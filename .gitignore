@@ -1,0 +1,8 @@
+*.nds
+*.sav
+*.dsv
+*.bin
+*.pk4
+*password*
+data/
+node_modules/
